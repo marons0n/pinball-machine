@@ -1,0 +1,4 @@
+repository "Pinball-Machine/Pinball-Machine@2475922484217@cloud"
+  path "/"
+    br "/main"
+    co "/main"
